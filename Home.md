@@ -1,1 +1,1 @@
-DiffTab is a data comparison tool that calculates and displays the differences between two or more DB tables(or sets of rows).
+DiffTab is a data comparison tool that calculates and displays the differences between two or more DB tables(or sets of rows). If two rowss have the same hash sum, it would treat those files as identical
