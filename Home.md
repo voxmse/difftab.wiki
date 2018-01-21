@@ -5,4 +5,17 @@ As git does, we compare hash sum of row data. If two rows have the same hash sum
 
 
 ## **Usage**
-The _**DiffTab**_ command is invoked from the command line, passing it one, two or three parameters: _ConfigFilePath_ _WorkDir_ _TraceMs_. A set of .log files(one per table) is created in the given _WorkDir_ directory.
+The _**DiffTab**_ command(Java JAR-packaged application) is invoked from the command line, passing it one, two or three parameters: _ConfigFilePath [WorkDir [TraceMs]]_. A set of .log files(one per table) is created in the given _WorkDir_ directory.
+
+_ConfigFilePath_ : XML file, the description of what we want to compare(DB connections, which tables(queries) to compare, which columns to comapre, ID(set_of_columns|ROWID), whether to compare ROWs or GROUPS_OF_ROWs(GROUP BY), hash sum algorithm, etc.
+
+_WorkDir_ : working directory, where auxiliary data, reports, logs are stored. The current directory by default. 
+
+_TraceMs_ : progress indicator's frequence. No progress output by default.
+
+Examples in the article use two tables(one is situated on Oracle DB and the second one on MsSql) with the same name **T1**(for simplicity's sake) and "almost" the same set of data:
+
+
+
+
+  
