@@ -56,8 +56,14 @@ _TraceMs_ : progress indicator's frequence. No progress output by default.
 Lets create two tables(one is situated on Oracle DB and the second one on MsSql) with the same name **T1**(for simplicity's sake) and "almost" the same set of data:
 
 <u>Oracle</u>
+CREATE TABLE T1(N NUMBER,V VARCHAR2(100),D DATE,PRIMARY KEY(N,V));
+INSERT INTO T1 VALUES(1,'A',TO_DATE('31.12.2017','DD.MM.YYYY'));
+INSERT INTO T1 VALUES(1,'A',TO_DATE('31.12.2017','DD.MM.YYYY'));
+INSERT INTO T1 VALUES(1,'A',TO_DATE('31.12.2017','DD.MM.YYYY'));
+INSERT INTO T1 VALUES(1,'A',TO_DATE('31.12.2017','DD.MM.YYYY'));
 
 <u>MS SQL</u>
+
 
 
 
