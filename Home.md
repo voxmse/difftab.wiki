@@ -4,7 +4,7 @@ _**DiffTab**_ is a data comparison tool that calculates and displays differences
 As git does, we compare hash sum of row data. If two rows have the same hash sum, it would treat those rows as identical. As the result of compareason, the generated report consists of IDs of rows unique(including N of repetitions) for each datasource. Another possibility is to compare groups of rows(GROUP BY column_list) using the same algorithm.
 
 There are two consecutive steps of execution:
-1. Select data and create row checkusum and row ID files for each table
+1. Select data and prepare row checkusum and row ID files for each table of each datasource(remote or local execution)
 2. Compare the prepared files and generate reports
 
 ## **Features**
