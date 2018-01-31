@@ -7,7 +7,13 @@ There are two consecutive steps of execution:
 1. Select data and prepare row checkusum and row ID files for each table of each datasource(remote or local execution)
 2. Compare the prepared files and generate reports
 
-## **Features**
+## **Features and requirements**
+
+<u>System requirements</u>
+* Java 8 SE
+* At least 256 MB of RAM available for the application
+* Some amount of storage for prepared RowCheckSum/RowId files and generated reports
+* JDBC drivers for your datasources are not included in the application and should be installed apart
 
 <u>Supported datasource types (JDBC drivers)</u>
 * Oracle (oracle.jdbc.OracleDriver)
@@ -20,25 +26,38 @@ There are two consecutive steps of execution:
 * Char, Varchar(2)
 * Number, Decimal, Integer, Float, Double, ...
 * Boolean
-* Date, Time, Timestamp
+* Date, Timestamp
+* Lob, Clob
 
 <u>Supported checksum algorithms</u>
-* MD5 128
+* MD5 128 (default)
 * Murmur2 160
 * SHA1 160
 * SHA2 256
 
+<u>Tables' selection modes</u>
+* Common tables present in all given datasources
+* Selected tables (default)
+
+<u>Row ID</u>
+* PK column list (by default)
+* DB dependent RowId (ROWID, %%physloc%%, ctid, ...)
+* Custom list of columns
+
 ## **Usage**
 The _**DiffTab**_ command(Java JAR-packaged application) is invoked from the command line, passing it one, two or three parameters: _ConfigFilePath [WorkDir [TraceMs]]_. A set of .log files(one per table) is created in the given _WorkDir_ directory.
 
-_ConfigFilePath_ : XML file, the description of what we want to compare(DB connections, which tables(queries) to compare, which columns to comapre, ID(set_of_columns|ROWID), whether to compare ROWs or GROUPS_OF_ROWs(GROUP BY), hash sum algorithm, etc.
+_ConfigFilePath_ : XML file, the description of what we want to compare(DB connections, which tables(queries) to compare, which columns to comapre, ID(set_of_columns|ROWID), whether to compare ROWs or GROUPS_OF_ROWs(GROUP BY), hash sum algorithm, etc. See msd/difftab/config.xsd for the XSD schema of such file.
 
 _WorkDir_ : working directory, where auxiliary data, reports, logs are stored. The current directory by default. 
 
 _TraceMs_ : progress indicator's frequence. No progress output by default.
 
-Examples in the article use two tables(one is situated on Oracle DB and the second one on MsSql) with the same name **T1**(for simplicity's sake) and "almost" the same set of data:
+Lets create two tables(one is situated on Oracle DB and the second one on MsSql) with the same name **T1**(for simplicity's sake) and "almost" the same set of data:
 
+<u>Oracle</u>
+
+<u>MS SQL</u>
 
 
 
