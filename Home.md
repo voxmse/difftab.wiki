@@ -1,4 +1,4 @@
-_**DiffTab**_ is a data comparison tool that calculates and displays differences between two or more DB tables(sets of rows). 
+_**DiffTab**_ is a fast data comparison tool that calculates and displays differences between two or more DB tables(sets of rows). 
 
 ## **Algorithm**
 As git does, we compare hash sum of row data. If two rows have the same hash sum, it would treat those rows as identical. As the result of compareason, the generated report consists of IDs of rows unique(including N of repetitions) for each datasource. Another possibility is to compare groups of rows(GROUP BY column_list) using the same algorithm.
@@ -49,19 +49,20 @@ The _**DiffTab**_ command(Java JAR-packaged application) is invoked from the com
 
 _ConfigFilePath_ : XML file, the description of what we want to compare(DB connections, which tables(queries) to compare, which columns to comapre, ID(set_of_columns|ROWID), whether to compare ROWs or GROUPS_OF_ROWs(GROUP BY), hash sum algorithm, etc. See msd/difftab/config.xsd for the XSD schema of such file.
 
-_WorkDir_ : working directory, where auxiliary data, reports, logs are stored. The current directory by default. 
+_WorkDir_ : working directory, where prepared files, application reports and logs are stored. The current directory by default. 
 
-_TraceMs_ : progress indicator's frequence. No progress output by default.
+_TraceMs_ : progress log cycle time. No progress output by default.
+
 
 Lets create two tables(one is situated on Oracle DB and the second one on MsSql) with the same name **T1**(for simplicity's sake) and "almost" the same set of data:
 
 <u>Oracle</u>
 
-CREATE TABLE T1(N NUMBER,V VARCHAR2(100),D DATE,PRIMARY KEY(N,V));
-INSERT INTO T1 VALUES(1,'A',TO_DATE('31.12.2017','DD.MM.YYYY'));
-INSERT INTO T1 VALUES(1,'B',TO_DATE('01.01.2018','DD.MM.YYYY'));
-INSERT INTO T1 VALUES(1,'C',NULL);
-INSERT INTO T1 VALUES(1,'A',TO_DATE('31.12.2017','DD.MM.YYYY'));
+`CREATE TABLE T1(N NUMBER,V VARCHAR2(100),D DATE,PRIMARY KEY(N,V));`<br>
+`INSERT INTO T1 VALUES(1,'A',TO_DATE('31.12.2017','DD.MM.YYYY'));`<br>
+`INSERT INTO T1 VALUES(1,'B',TO_DATE('01.01.2018','DD.MM.YYYY'));`<br>
+`INSERT INTO T1 VALUES(1,'C',NULL);`<br>
+`INSERT INTO T1 VALUES(1,'A',TO_DATE('31.12.2017','DD.MM.YYYY'));`<br>
 
 <u>MS SQL</u>
 
