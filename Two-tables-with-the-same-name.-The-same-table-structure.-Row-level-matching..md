@@ -26,8 +26,8 @@
 
 <u>Report file T1.log</u><br />
 `type;"MsSqlDemo":"N","V";count;"OracleDemo":"N","V";count;`<br />
-D;;;"1","C";1;
-D;"1","B";1;;;
-D;;;"1","B";1;
+`D;;;"1","C";1;`<br />
+`D;"1","B";1;;;`<br />
+`D;;;"1","B";1;`<br />
 
 The "D" character in the "type" column of the report means that we have discrepancies in rows' data. As we can see, two rows from the "OracleDemo" datasource where are found in the "MySqlDemo" datasource. And in turn, one row from the "MySqlDemo" is not present in the "OracleDemo". All the three columns of the table are used for row data comparison. in addition to this the "(Primary)Key" columns "N" and "V" are serialized and their values are present in the report to allow us to find the rows in the database.
