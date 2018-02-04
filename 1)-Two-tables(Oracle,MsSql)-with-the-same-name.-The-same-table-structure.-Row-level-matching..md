@@ -11,7 +11,7 @@
 
 <u>Configuration file difftab_demo.xml</u><br />
 `<?xml version="1.0" encoding="UTF-8"?>`<br />
-`<cmp:config xmlns:cmp="http://mse.difftab" groupByKey="false">`<br />
+`<cmp:config xmlns:cmp="http://mse.difftab">`<br />
   `<sourceDb name="OracleDemo" schema="MSE" connectionUrl="jdbc:oracle:thin:@//localhost:1522/msepdb;defaultRowPrefetch=1000;user=mse;password=pwdpwdpwd">`<br />
     `<table nameFilter="T1"/>`<br />
   `</sourceDb>`<br />
