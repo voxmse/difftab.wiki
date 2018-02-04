@@ -47,7 +47,7 @@ The goal is to detect absent tables and tables with a changed columns' structure
 `04.02.2018 11:34:37.476:INF:sort:MySqlDemo_2.0:sort is finished:`<br />
 `04.02.2018 11:34:37.476:INF:compare:0:compare is started`<br />
 `04.02.2018 11:34:37.554:INF:compare:0:compare is finished`<br />
-`04.02.2018 11:34:37.586:INF:1 mismatches have been detected`<br />
+`04.02.2018 11:34:37.586:INF:2 mismatches have been detected`<br />
 
 The second parameter "." means we use the current directory to store application data and reports.<br />
 The third parameter "3000" means we will generate trace output at the beginning/end of each stage(exec,read,sort,compare) and for each 3000ms in the course of a stage. 
