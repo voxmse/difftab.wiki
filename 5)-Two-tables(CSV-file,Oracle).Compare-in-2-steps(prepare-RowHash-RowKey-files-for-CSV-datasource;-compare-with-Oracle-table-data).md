@@ -49,4 +49,24 @@ You may relocate it, if you need it. The PREPARED.XML file contains a descriptio
 `INSERT INTO T1 VALUES(1,'C',TO_DATE('01.03.2018 05:23:43','DD.MM.YYYY HH24:MI:SS'))`<br />
 
 <u>Configuration file difftab_demo_prepare.xml</u><br/>
+`<cmp:config xmlns:cmp="http://mse.difftab">`<br/>
+  `<sourceDb name="OracleDemo" connectionUrl="jdbc:oracle:thin:@//localhost:1522/msepdb;defaultRowPrefetch=1000;user=mse;password=pwdpwdpwd">`<br/>
+    `<table nameFilter="T1">`<br/>
+	  `<column nameFilter="N" key="true"/>`<br/>
+	  `<column nameFilter="V" key="true"/>`<br/>
+	  `<column nameFilter="D" key="true"/>`<br/>
+    `</table>`<br/>
+  `</sourceDb>`<br/>
+  `<sourcePrepared name="CsvDemo"/>`<br/>
+`</cmp:config>`<br/>
+
+<u>Command line</u><br/>
+`c:\TEMP\difftab>%JAVA_HOME%\bin\java -cp DiffTab.jar;ojdbc8.jar;csvjdbc-1.0-34.jar mse.difftab.DiffTab difftab_demo.xml`<br/>
+`05.02.2018 00:12:01.318:INF:2 mismatches have been detected`<br/>
+
+<u>Report file T1.log</u><br/>
+`type;"CsvDemo":"D","N","V";count;"OracleDemo":"D","N","V";count;`<br/>
+`D;;;"1","A","31.12.2017 23:06:59.000000000";1;`<br/>
+`D;"1","A","31.12.2017 23:07:00.000000000";1;;;`<br/>
+
 
