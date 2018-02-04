@@ -15,6 +15,11 @@ There are two consecutive steps of execution:
 * Some amount of storage for prepared RowCheckSum/RowId files and generated reports
 * JDBC drivers for your datasources are not included in the application and should be installed apart
 
+<u>DB privileges</u>
+* Select the concerned data
+* Get a list available tables
+* Get a list available columns
+
 <u>Supported datasource types (JDBC drivers)</u>
 * Oracle (oracle.jdbc.OracleDriver)
 * Microsoft Sql Server (com.microsoft.sqlserver.jdbc.SQLServerDriver)
