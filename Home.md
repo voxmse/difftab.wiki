@@ -25,7 +25,7 @@ There are two consecutive steps of execution:
 * Microsoft Sql Server (com.microsoft.sqlserver.jdbc.SQLServerDriver)
 * PostgreSQL (org.postgresql.Driver)
 * MySQL (com.mysql.jdbc.Driver)
-* Plain Text Files (org.relique.jdbc.csv.CsvDriver)
+* Plain Text and DBF files (org.relique.jdbc.csv.CsvDriver)
 
 <u>Supported data types(groups of mutually comparable types)</u>
 * (N)Char, (N)Varchar(2), CLOB, Long, Text, ...
