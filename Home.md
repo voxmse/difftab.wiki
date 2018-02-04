@@ -17,8 +17,8 @@ There are two consecutive steps of execution:
 
 <u>DB privileges</u>
 * Select the concerned data
-* Get a list available tables
-* Get a list available columns
+* Get a list of available tables
+* Get a list of available columns
 
 <u>Supported datasource types (JDBC drivers)</u>
 * Oracle (oracle.jdbc.OracleDriver)
