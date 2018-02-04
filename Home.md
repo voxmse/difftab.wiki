@@ -23,11 +23,12 @@ There are two consecutive steps of execution:
 * Plain Text Files (org.relique.jdbc.csv.CsvDriver)
 
 <u>Supported data types(groups of mutually comparable types)</u>
-* Char, Varchar(2)
+* (N)Char, (N)Varchar(2), CLOB, Long, Text, ...
+* RAW, Binary, BLOB, ....
 * Number, Decimal, Integer, Float, Double, ...
 * Boolean
-* Date, Timestamp
-* Lob, Clob
+* Date, Timestamp, ...
+* Time
 
 <u>Supported checksum algorithms</u>
 * MD5 128 (default)
@@ -52,21 +53,3 @@ _ConfigFilePath_ : XML file, the description of what we want to compare(DB conne
 _WorkDir_ : working directory, where prepared files, application reports and logs are stored. The current directory by default. 
 
 _TraceMs_ : progress log cycle time. No progress output by default.
-
-
-Lets create two tables(one is situated on Oracle DB and the second one on MsSql) with the same name **T1**(for simplicity's sake) and "almost" the same set of data:
-
-<u>Oracle</u>
-
-`CREATE TABLE T1(N NUMBER,V VARCHAR2(100),D DATE,PRIMARY KEY(N,V));`<br>
-`INSERT INTO T1 VALUES(1,'A',TO_DATE('31.12.2017','DD.MM.YYYY'));`<br>
-`INSERT INTO T1 VALUES(1,'B',TO_DATE('01.01.2018','DD.MM.YYYY'));`<br>
-`INSERT INTO T1 VALUES(1,'C',NULL);`<br>
-`INSERT INTO T1 VALUES(1,'A',TO_DATE('31.12.2017','DD.MM.YYYY'));`<br>
-
-<u>MS SQL</u>
-
-
-
-
-  
