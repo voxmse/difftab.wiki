@@ -37,7 +37,6 @@ There are two consecutive steps of execution:
 
 <u>Supported checksum algorithms</u>
 * MD5 128 (default)
-* Murmur2 160
 * SHA1 160
 * SHA2 256
 
