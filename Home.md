@@ -62,3 +62,4 @@ A set of .log files(one per table) is created in the given _WorkDir_ directory.
 
 ## **In development**
 * Support of NoSQL databases(Mongodb,Cassandra)
+* Example of an incremental refresh of DWH table using https://github.com/voxmse/cptab
