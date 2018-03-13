@@ -59,3 +59,6 @@ _WorkDir_ : working directory, where prepared files, application reports and log
 _TraceMs_ : progress log cycle time. No progress output by default.
 
 A set of .log files(one per table) is created in the given _WorkDir_ directory.
+
+## **In development**
+* Support of NoSQL databases(Mongodb,Cassandra)
