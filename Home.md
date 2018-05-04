@@ -42,7 +42,7 @@ There are two consecutive steps of execution:
 
 <u>Tables' selection modes</u>
 * Common tables present in all given datasources
-* Selected tables (default)
+* Selected tables/queries (default)
 
 <u>Row ID(key columns' list)</u>
 * PK column list (by default)
