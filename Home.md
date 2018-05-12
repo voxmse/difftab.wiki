@@ -60,6 +60,9 @@ _TraceMs_ : progress log cycle time. No progress output by default.
 
 A set of .log files(one per table) is created in the given _WorkDir_ directory.
 
+## **Examples**
+See the "Pages" box on the right side of this page
+
 ## **In development**
 * Support of NoSQL databases(Mongodb,Cassandra)
 * Example of an incremental refresh of DWH table using https://github.com/voxmse/cptab
