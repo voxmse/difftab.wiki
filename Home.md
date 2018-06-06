@@ -68,8 +68,9 @@ _TraceMs_ : progress log cycle time. No progress output by default.
 A set of .log files(one per table) is created in the given _WorkDir_ directory.
 
 ## **Examples**
-[[Two tables(Oracle,MsSql) with the same name. The same table structure. Row level matching.]]
-[[Three tables(Oracle,MsSql,MsSql) with different names. The same table structure. Row level matching.]]
+* [[Two tables(Oracle,MsSql) with the same name. The same table structure. Row level matching.]]
+* [[Three tables(Oracle,MsSql,MsSql) with different names. The same table structure. Row level matching.]]
+* Two queries(MySql,MySql). The same column set. Group_of_rows level matching. With trace.
 
 ## **In development**
 * Support of NoSQL databases(Mongodb,Cassandra)
