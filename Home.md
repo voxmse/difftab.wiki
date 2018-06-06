@@ -49,6 +49,13 @@ There are two consecutive steps of execution:
 * DB dependent RowId (ROWID, %%physloc%%, ctid, ...)
 * Custom list of columns
 
+## **How to compile**
+1. Install Java 8 SE JDK
+2. Install maven
+3. Download and unzip the ZIP of the project. See the "<>Code" tab
+4. cd difftab-master
+5. mvn package
+
 ## **Usage**
 The _**DiffTab**_ command(Java JAR-packaged application) is invoked from the command line, passing it one, two or three parameters: _ConfigFilePath [WorkDir [TraceMs]]_
 
@@ -66,4 +73,7 @@ See the "Pages" drop-down list box on the upper right side of this page
 ## **In development**
 * Support of NoSQL databases(Mongodb,Cassandra)
 * Example of an incremental refresh of DWH table using https://github.com/voxmse/cptab
-* "How to compile it" for DBAs 
+
+## **Any Questions?**
+* skype: vox mse
+* email: voxmse@gmail.com
