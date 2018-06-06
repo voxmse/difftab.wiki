@@ -73,6 +73,7 @@ A set of .log files(one per table) is created in the given _WorkDir_ directory.
 * [[Two queries(MySql,MySql). The same column set. Group_of_rows level matching. With trace.]]
 * [[Calculate checksum for a PostgreSQL table.]]
 * [[Two tables(CSV file,Oracle).Compare in 2 steps(prepare RowHash RowKey files for CSV datasource; compare with Oracle table data)]]
+* [[Incremental refresh of DWH table]]
 
 ## **In development**
 * Support of NoSQL databases(Mongodb,Cassandra)
