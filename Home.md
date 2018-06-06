@@ -52,7 +52,7 @@ There are two consecutive steps of execution:
 ## **Usage**
 The _**DiffTab**_ command(Java JAR-packaged application) is invoked from the command line, passing it one, two or three parameters: _ConfigFilePath [WorkDir [TraceMs]]_
 
-_ConfigFilePath_ : XML file, the description of what we want to compare(DB connections, which tables(queries) to compare, which columns to comapre, ID(set_of_columns|ROWID), whether to compare ROWs or GROUPS_OF_ROWs(GROUP BY), hash sum algorithm, etc. See **mse/difftab/config.xsd** for the XSD schema of such file.
+_ConfigFilePath_ : XML file, the description of what we want to compare(DB connections, which tables(queries) to compare, which columns to comapre, ID(set_of_columns|ROWID), whether to compare ROWs or GROUPS_OF_ROWs(GROUP BY), hash sum algorithm, etc. See **https://github.com/voxmse/difftab/blob/master/src/main/java/mse/difftab/config.xsd** for the XSD schema of such file.
 
 _WorkDir_ : working directory, where prepared files, application reports and logs are stored. The current directory by default. 
 
