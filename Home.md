@@ -1,9 +1,13 @@
 _**DiffTab**_ is a fast heterogeneous data comparison tool that detects and reports differences between two or more DB tables(sets of rows). May be used for a data replication validation, fast data warehouse refreshment, table's checksum calculation, validation of ETL development/SQL optimisation, etc. >100'000 rows per second without any processing on DB side.
 
 ## **Algorithm**
-As git does, we compare hash sum of row data. If two rows have the same hash sum, it would treat those rows as identical. As the result of comparison, the generated report consists of IDs(sets of Key columns) of rows unique(including N of repetitions) for each datasource. Another possibility is to compare groups of rows(GROUP BY column_list) using the same algorithm.
+As git does, we compare hash sum of row data. If two rows/groups_of_columns have the same hash sum, it would treat those rows as identical. 
 
-There are two consecutive steps of execution:
+There are two mode of compareason(the internally implemented full outer join algorythm is used):
+* Match datasources by hash code of all concerned columns. As the result of comparison. The mode is limited because in the report we can only see the facts of absence of row(columnset) in another datasource(s). After that you may continue the investigation of the detected discrepancies using the logged values of key columns. 
+* Match datasources by hash code of key(serialized|logged) columns + match by hash code of the rest of the concerned columns. In this case the application of the full outer join algorythm is more evident and you can see for each unique set of key columns why a discrepancy is detected(for each datasource: N of rows in the group, hashsum for the rest of columns). 
+
+The utility works in two consecutive independent steps(may be used to adapth the utility to your needs) :
 1. Select data and prepare row checkusum and row ID files for each table of each datasource(remote or local execution)
 2. Compare the prepared files and generate reports
 
