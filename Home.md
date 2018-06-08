@@ -50,7 +50,7 @@ The utility works in two consecutive independent steps(may be used to adapth the
 * Common tables present in all given datasources
 * Selected tables/queries (default)
 
-<u>Row ID(key columns' list)</u>
+<u>Key columns' list</u>
 * PK column list (by default)
 * DB dependent RowId (ROWID, %%physloc%%, ctid, ...)
 * Custom list of columns
