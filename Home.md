@@ -30,6 +30,7 @@ The utility works in two consecutive independent steps(may be used to adapth the
 * PostgreSQL (org.postgresql.Driver)
 * MySQL (com.mysql.jdbc.Driver)
 * Plain Text and DBF files (org.relique.jdbc.csv.CsvDriver)
+* MongoDB (difftab.jdbc.mongo)
 
 <u>Supported data types(groups of mutually comparable types)</u>
 * (N)Char, (N)Varchar(2), CLOB, Long, Text, ...
@@ -38,6 +39,7 @@ The utility works in two consecutive independent steps(may be used to adapth the
 * Boolean
 * Date, Timestamp, ...
 * Time
+* ROWID, ObjectId, UUID, ...
 
 <u>Supported checksum algorithms</u>
 * MD5 128 (default)
