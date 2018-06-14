@@ -40,6 +40,9 @@ The utility works in two consecutive independent steps(may be used to adapth the
 * Date, Timestamp, ...
 * Time
 * ROWID, ObjectId, UUID, ...
+* Map
+* List
+* Set
 
 <u>Supported checksum algorithms</u>
 * MD5 128 (default)
