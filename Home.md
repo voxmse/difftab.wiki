@@ -85,8 +85,10 @@ A set of .log files(one per table) is created in the given _WorkDir_ directory.
 * [[Incremental refresh of DWH table]]
 
 ## **In development**
-* Support of NoSQL databases(Mongodb,Cassandra)
+* Support of NoSQL databases(Cassandra)
+* Secondary(non-grouping,for the sake of serialization only) keys for groupByKey="true"
 * Example of an incremental refresh of DWH table using https://github.com/voxmse/cptab
+* Support of XML and JSON column datatypes 
 
 ## **Any Questions?**
 * skype: vox mse
