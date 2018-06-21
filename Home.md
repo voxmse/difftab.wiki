@@ -31,6 +31,7 @@ The utility works in two consecutive independent steps(may be used to adapth the
 * MySQL (com.mysql.jdbc.Driver)
 * Plain Text and DBF files (org.relique.jdbc.csv.CsvDriver)
 * MongoDB (difftab.jdbc.mongo)
+* Cassandra (difftab.jdbc.cassandra)
 
 <u>Supported data types(groups of mutually comparable types)</u>
 * (N)Char, (N)Varchar(2), CLOB, Long, Text, ...
