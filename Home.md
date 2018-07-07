@@ -91,7 +91,7 @@ A set of .log files(one per table) is created in the given _WorkDir_ directory.
 * NoSQL examples
 * Secondary(non-grouping,for the sake of serialization only) keys for groupByKey="true"
 * Example of an incremental refresh of DWH table using https://github.com/voxmse/cptab
-* Support of Tuple datatype
+* Support of TupleValue and LocalDate datatypes(Cassandra)
 * Support of XML and JSON column datatypes
 
 
