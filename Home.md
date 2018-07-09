@@ -1,4 +1,4 @@
-_**DiffTab**_ is a fast heterogeneous data comparison tool that detects and reports differences between two or more SQL DB tables/NoSQL tablelike structures (sets of rows). May be used for a data replication validation, fast data warehouse refreshment, table's checksum calculation, validation of ETL development/SQL optimisation, etc. >>100'000 rows per second without any processing on DB side.
+_**DiffTab**_ is a fast heterogeneous data comparison tool that detects and reports differences or|and similarities between two or more SQL DB tables/NoSQL tablelike structures (sets of rows). May be used for a data replication validation, fast data warehouse refreshment, table's checksum calculation, validation of ETL development/SQL optimisation, etc. >>100'000 rows per second without any processing on DB side.
 
 ## **Algorithm**
 As git does, we compare hash sum of row data. If two rows/groups_of_columns have the same hash sum, it would treat those rows as identical. 
