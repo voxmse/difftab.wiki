@@ -86,6 +86,7 @@ A set of .log files(one per table) is created in the given _WorkDir_ directory.
 * [[Incremental refresh of DWH table]]
 
 ## **In development**
+* Support of authentication for the Cassandra JDBC driver
 * NoSQL examples
 * Secondary(non-grouping,for the sake of serialization only) keys for groupByKey="true"
 * Example of an incremental refresh of DWH table using https://github.com/voxmse/cptab
