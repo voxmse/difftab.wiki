@@ -79,6 +79,7 @@ A set of .log files(one per table) is created in the given _WorkDir_ directory.
 
 ## **Examples**
 * [[Two tables(Oracle,MsSql) with the same name. The same table structure. Row level matching.]]
+* [[Test of perf. 100'000'000 rows]]
 * [[Three tables(Oracle,MsSql,MsSql) with different names. The same table structure. Row level matching.]]
 * [[Two queries(MySql,MySql). The same column set. Group_of_rows level matching. With trace.]]
 * [[Calculate checksum for a PostgreSQL table.]]
