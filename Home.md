@@ -5,7 +5,7 @@ As git does, we compare hash sum of row data. If two rows/groups_of_columns have
 
 There are two mode of compareason(the internally implemented full outer join algorythm is used):
 * Match datasources by a "syntetic" hash code for the full set of concerned columns. The mode is limited because in the report we can only see the facts of absence of the row(columnset) in another datasource(s). After that you may continue the investigation of the detected discrepancies using the logged values of key columns. 
-* Match datasources by hash code of key(serialized|logged) columns(BROUP BY) + match by the summary hash code of the rest of the concerned columns of rows with the same GROUP BY hash code. In this case the application of the full outer join algorythm is more evident and for each unique set of key(GROUP BY, serialized) columns you can see why the discrepancy is detected(for each datasource: N of rows in the group, hashsum for the rest of columns). 
+* Match datasources by hash code of key(serialized|logged) columns(GROUP BY) + match by the summary hash code of the rest of the concerned columns of rows with the same GROUP BY hash code. In this case the application of the full outer join algorythm is more evident and for each unique set of key(GROUP BY, serialized) columns you can see why the discrepancy is detected(for each datasource: N of rows in the group, hashsum for the rest of columns). 
 
 The utility works in two consecutive independent steps(may be used to adapth the utility to your needs) :
 1. Select data and prepare row checkusum and row ID(serialized values of key columns) files for each table of each datasource(either remote or local execution is possible)
